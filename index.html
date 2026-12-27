@@ -46,19 +46,6 @@ footer{padding:34px 0 110px;text-align:center;font-family:Arial,sans-serif;color
 .carousel .counter{position:absolute;top:14px;right:14px;background:rgba(11,9,6,.78);color:#f5ead6;font-family:Arial,sans-serif;font-size:13px;padding:7px 12px;border-radius:999px;z-index:2}
 @media(max-width:820px){.carousel .slide img{height:520px}}
 
-.auto{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
-.phone{background:#111b21;border:1px solid #25d36666;border-radius:26px;padding:20px;box-shadow:0 18px 44px #0009}
-.phone .who{font-family:Arial,sans-serif;font-weight:800;color:#fff;margin-bottom:14px}
-.bubble{background:#202c33;color:#e9edef;font-family:Arial,sans-serif;font-size:15px;line-height:1.55;border-radius:14px;padding:16px;white-space:pre-line}
-.bubble b{color:#25d366}
-.confirmbox{background:#171208;border:1px solid #c9a24b55;border-radius:26px;padding:24px}
-.confirmbox label{display:block;font-family:Arial,sans-serif;font-size:13px;font-weight:700;color:#e8c476;margin:14px 0 6px}
-.confirmbox select,.confirmbox input{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #c9a24b66;background:#0b0906;color:#f5ead6;font-family:Arial,sans-serif;font-size:16px}
-.confirmbox button{margin-top:18px;border:0;cursor:pointer;width:100%}
-#confirmResult{display:none;margin-top:18px;background:#123524;border:1px solid #25d36688;color:#eafff1;font-family:Arial,sans-serif;line-height:1.55;border-radius:16px;padding:18px}
-#confirmResult strong{display:block;font-size:20px;margin-bottom:6px}
-.note{font-family:Arial,sans-serif;font-size:13px;color:#bfae8c;line-height:1.55;margin-top:14px}
-@media(max-width:820px){.auto{grid-template-columns:1fr}}
 </style></head><body><div style="background:#e8c476;color:#171106;font-family:Arial,sans-serif;font-weight:700;text-align:center;padding:10px 16px;font-size:14px">👀 Preview — prévia do site do Val Coiffeur</div>
 <header><div class="wrap nav"><div class="logo">Val<small>COIFFEUR</small></div><a class="btn" href="https://wa.me/5524999481671?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Val%20Coiffeur.%20Tem%20hor%C3%A1rio%20dispon%C3%ADvel%3F%20Qual%20o%20pre%C3%A7o%3F">Agendar horário</a></div></header>
 <main class="wrap">
@@ -81,42 +68,6 @@ footer{padding:34px 0 110px;text-align:center;font-family:Arial,sans-serif;color
 
 </div></section>
 
-
-<section id="agendamento-automatico"><h2>Agendamento que já <em>adianta</em> o atendimento</h2>
-<p class="sub">A cliente toca no serviço e a mensagem já chega perguntando horário disponível e preço. A resposta automática do WhatsApp Business apresenta os valores e, quando o salão confirma, a cliente recebe o aviso de horário marcado com dia e hora.</p>
-<div class="auto">
-<div class="phone" aria-label="Demonstração da resposta automática no WhatsApp Business">
-<div class="who">Val Coiffeur · WhatsApp Business</div>
-<div class="bubble">Olá! Obrigada por chamar o <b>Val Coiffeur</b> ✨
-Para adiantar seu atendimento, me conta qual serviço você quer e qual dia prefere.
-
-<b>Preços</b>
-✂️ Corte: R$ ___
-💨 Escova: R$ ___
-✨ Mechas: R$ ___
-🎨 Colorimetria: R$ ___
-💅 Unhas: R$ ___
-👁️ Sobrancelhas: R$ ___
-🌸 Depilação: R$ ___
-
-Assim que confirmarmos, você recebe:
-✅ <b>Horário marcado</b> — dia __/__ às __:__</div>
-<p class="note">Demonstração da resposta automática. Os preços são preenchidos pela Val antes de ativar — nenhum valor foi inventado.</p>
-</div>
-<div class="confirmbox">
-<h3 style="color:#e8c476;font-size:26px;font-weight:400">Confirmação automática</h3>
-<p class="note">Veja como a cliente recebe o aviso depois que o salão confirma o agendamento:</p>
-<label for="svcConfirm">Serviço</label>
-<select id="svcConfirm"><option>Corte de cabelo</option><option>Escova</option><option>Mechas</option><option>Colorimetria</option><option>Unhas</option><option>Sobrancelhas</option><option>Depilação</option></select>
-<label for="dateConfirm">Dia</label>
-<input id="dateConfirm" type="date">
-<label for="timeConfirm">Hora</label>
-<input id="timeConfirm" type="time">
-<button class="btn" type="button" id="btnConfirm">Ver confirmação</button>
-<div id="confirmResult" role="status" aria-live="polite"></div>
-<p class="note">É uma demonstração visual do aviso. O horário só fica marcado quando o salão confirma com a cliente.</p>
-</div>
-</div></section>
 
 <section><h2>Trabalhos <em>reais</em> do salão</h2><p class="sub">23 trabalhos reais de cabelo do Val Coiffeur, direto do nosso Instagram @valcoiffeuraterrado. O carrossel passa sozinho — toque ou passe o mouse para pausar.</p>
 <div class="carousel" id="trabalhosCarousel" aria-label="Carrossel de trabalhos de cabelo do Val Coiffeur">
@@ -162,18 +113,5 @@ c.addEventListener('mouseenter',stop);c.addEventListener('mouseleave',play);
 c.addEventListener('touchstart',function(e){stop();x=e.touches[0].clientX;},{passive:true});
 c.addEventListener('touchend',function(e){if(x!==null){var d=e.changedTouches[0].clientX-x;if(Math.abs(d)>40)go(i+(d<0?1:-1));x=null;}play();},{passive:true});
 go(0);play();})();
-</script>
-<script>
-(function(){var b=document.getElementById('btnConfirm');if(!b)return;
-b.addEventListener('click',function(){
- var svc=document.getElementById('svcConfirm').value;
- var dv=document.getElementById('dateConfirm').value;
- var tv=document.getElementById('timeConfirm').value;
- var r=document.getElementById('confirmResult');r.style.display='block';
- if(!dv||!tv){r.innerHTML='<strong>Escolha o dia e a hora</strong>Assim a cliente vê exatamente quando é o horário dela.';return;}
- var parts=dv.split('-');var d=new Date(+parts[0],+parts[1]-1,+parts[2]);
- var dia=d.toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'});
- r.innerHTML='<strong>✅ Horário marcado</strong>'+svc+' — '+dia+', às '+tv+'.<br>Te esperamos no Val Coiffeur ✨';
-});})();
 </script>
 </body></html>
